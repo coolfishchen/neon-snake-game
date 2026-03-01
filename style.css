@@ -1,0 +1,103 @@
+:root {
+    --bg-color: #121212;
+    --snake-color: #00ff88;
+    --food-color: #ff0055;
+    --text-color: #ffffff;
+    --border-color: #333333;
+    --accent-color: #2196f3;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+}
+
+.game-container {
+    text-align: center;
+    background: #1e1e1e;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--border-color);
+}
+
+.header h1 {
+    margin: 0 0 1rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    background: linear-gradient(45deg, var(--snake-color), var(--accent-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.scores {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.score-box {
+    padding: 0.5rem 1rem;
+    background: #2a2a2a;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    border: 1px solid #444;
+}
+
+.highlight {
+    border-color: var(--accent-color);
+}
+
+canvas {
+    background: #000000;
+    border: 3px solid #333;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.1);
+    display: block;
+    margin: 0 auto;
+}
+
+.controls-info {
+    margin-top: 1.5rem;
+}
+
+.controls-info p {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.controls-info span {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+#start-btn {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--accent-color);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+#start-btn:hover {
+    background: #1976d2;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+#start-btn:active {
+    transform: translateY(0);
+}
